@@ -1,1 +1,1 @@
-Welcome to the Proyecto-Doom wiki!
+Proyecto DOOM
