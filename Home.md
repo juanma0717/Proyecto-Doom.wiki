@@ -26,4 +26,7 @@ DOOM - Esp32 - Micro python - DIY - Miniconsola - Asequible
 
 # Resultado Final
 
+![Resultado_Final](https://github.com/user-attachments/assets/4f6134de-fc31-4c16-94c8-474851e6e964)
+
 # Video 
+[![Alt text](https://i9.ytimg.com/vi/RTt2J5ldDGo/mqdefault.jpg?sqp=CLC70bcG-oaymwEmCMACELQB8quKqQMa8AEB-AHSBoAC4AOKAgwIABABGHIgSCg6MA8=&rs=AOn4CLC1xFNVR_9DOYOby9jscaQATIAmYg)](https://youtu.be/RTt2J5ldDGo)
