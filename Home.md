@@ -22,11 +22,11 @@ DOOM - Esp32 - Micro python - DIY - Miniconsola - Asequible
 # **Poster**
 [PosterProyectoDoom](https://github.com/user-attachments/files/17123468/PosterProyectoDoom_Berdugo_Camargo_Arciniegas.pdf)
 
-![Poster_DOOM.jpeg](https://github.com/user-attachments/assets/fcc3f7ab-36dd-443b-89f1-46c6f78b69f8)
+![Poster_DOOM.jpeg](https://github.com/juanma0717/Proyecto-Doom/blob/main/Recursos/poster.jpg)
 
 # Resultado Final
 
-![Resultado_Final](https://github.com/user-attachments/assets/4f6134de-fc31-4c16-94c8-474851e6e964)
+![Resultado_Final](https://github.com/juanma0717/Proyecto-Doom/blob/main/Recursos/Resultado_Final.jpg)
 
 # Video 
 [![Alt text](https://i9.ytimg.com/vi/RTt2J5ldDGo/mqdefault.jpg?sqp=CLC70bcG-oaymwEmCMACELQB8quKqQMa8AEB-AHSBoAC4AOKAgwIABABGHIgSCg6MA8=&rs=AOn4CLC1xFNVR_9DOYOby9jscaQATIAmYg)](https://youtu.be/RTt2J5ldDGo)
