@@ -20,6 +20,10 @@ consola, el único límite es tu imaginación
 DOOM - Esp32 - Micro python - DIY - Miniconsola - Asequible
  
 ## **Poster**
-[PosterProyectoDoom](https://github.com/user-attachments/files/17123468/PosterProyectoDoom_Berdugo_Camargo_Arciniegas.pdf)
+[PosterProyectoDoom.pdf](https://github.com/user-attachments/files/17123468/PosterProyectoDoom_Berdugo_Camargo_Arciniegas.pdf)
 
-![](https://github.com/user-attachments/assets/fcc3f7ab-36dd-443b-89f1-46c6f78b69f8)
+![Poster_DOOM.jpeg](https://github.com/user-attachments/assets/fcc3f7ab-36dd-443b-89f1-46c6f78b69f8)
+
+## Resultado Final
+
+## Video 
