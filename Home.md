@@ -14,5 +14,6 @@ en el proceso, obteniendo una consola completamente funcional y con el excelente
 DOOM. Este proyecto tipo DIY puede ser escalable, añadiéndole más funcionalidades a la
 consola, el único límite es tu imaginación
 
-
+## Palabras Clave
+DOOM - Esp32 - Micro python - DIY - Miniconsola - Asequible
  
