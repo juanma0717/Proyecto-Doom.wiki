@@ -5,6 +5,14 @@
 - [Santiago Camargo Molina](sacamargom@unal.edu.co)
 - [Fabian Camilo Arciniegas Morales](farciniegas@unal.edu.co)
 
+## Introducción
+Diseñar tu propia consola de videojuegos puede llegar a ser algo abrumador si no tienes los
+conocimientos técnicos que se requieren para eso, por esta razón, muchas veces preferimos comprar
+las consolas, aunque sean relativamente costosas. Por este motivo, hemos realizado un proyecto
+para diseñar y fabricar tu propia consola tipo gameboy, para que puedas aprender y divertirte
+en el proceso, obteniendo una consola completamente funcional y con el excelente juego
+DOOM. Este proyecto tipo DIY puede ser escalable, añadiéndole más funcionalidades a la
+consola, el único límite es tu imaginación
 
 
  
