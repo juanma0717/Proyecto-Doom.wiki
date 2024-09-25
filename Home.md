@@ -1,3 +1,3 @@
-# Proyecto DOOM ![Logo_Doom](https://github.com/user-attachments/assets/f3309069-a1c2-4d1b-a24e-44cd86b077c8)
+# Proyecto DOOM ![Logo_Doom (1)](https://github.com/user-attachments/assets/a497d1b4-4906-491a-ac7d-1564e7087c4b)
 
 
